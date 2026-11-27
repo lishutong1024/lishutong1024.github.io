@@ -1,3 +1,8 @@
 .cache
 .temp
 dist
+node_modules
+.git
+.idea
+.DS_Store
+.pnpm

@@ -1,30 +1,88 @@
-.vp-tag-jmc3 {
-  --vp-tag-color: #d5393e;
-  --vp-tag-hover-color: #b8272c;
-  --vp-tag-bg: rgba(244, 63, 94, 0.14);
+.vp-tag-z966gw {
+  --vp-tag-color: rgb(51, 114, 28);
+  --vp-tag-hover-color: rgb(33, 74, 18);
+  --vp-tag-bg: rgba(51, 114, 28, 0.14);
 }
-.vp-tag-y9bv {
-  --vp-tag-color: #3a5ccc;
-  --vp-tag-hover-color: #3451b2;
-  --vp-tag-bg: rgba(100, 108, 255, 0.14);
+
+[data-theme="dark"] .vp-tag-z966gw {
+  --vp-tag-color: rgb(77, 172, 42);
+  --vp-tag-hover-color: rgb(98, 206, 58);
+  --vp-tag-bg: rgba(77, 172, 42, 0.14);
 }
-.vp-tag-e9o8 {
-  --vp-tag-color: #fab10f;
-  --vp-tag-hover-color: #f39c12;
-  --vp-tag-bg: rgba(255, 213, 0, 0.14);
+.vp-tag-euwm0r {
+  --vp-tag-color: rgb(175, 36, 141);
+  --vp-tag-hover-color: rgb(133, 27, 107);
+  --vp-tag-bg: rgba(175, 36, 141, 0.14);
 }
-.vp-tag-ypzp {
-  --vp-tag-color: #55aaee;
-  --vp-tag-hover-color: #2391e9;
-  --vp-tag-bg: rgba(21, 123, 206, 0.1333);
+
+[data-theme="dark"] .vp-tag-euwm0r {
+  --vp-tag-color: rgb(226, 110, 197);
+  --vp-tag-hover-color: rgb(234, 153, 214);
+  --vp-tag-bg: rgba(226, 110, 197, 0.14);
 }
-.vp-tag-53y4 {
-  --vp-tag-color: #cc3366;
-  --vp-tag-hover-color: #d55680;
-  --vp-tag-bg: rgba(217, 102, 140, 0.2);
+.vp-tag-1cbxx9j {
+  --vp-tag-color: rgb(187, 34, 77);
+  --vp-tag-hover-color: rgb(144, 26, 60);
+  --vp-tag-bg: rgba(187, 34, 77, 0.14);
 }
-.vp-tag-vmgd {
-  --vp-tag-color: #cc9933;
-  --vp-tag-hover-color: #be7f3f;
-  --vp-tag-bg: rgba(161, 107, 54, 0.2);
+
+[data-theme="dark"] .vp-tag-1cbxx9j {
+  --vp-tag-color: rgb(230, 115, 147);
+  --vp-tag-hover-color: rgb(237, 158, 181);
+  --vp-tag-bg: rgba(230, 115, 147, 0.14);
+}
+.vp-tag-14ojure {
+  --vp-tag-color: rgb(27, 108, 133);
+  --vp-tag-hover-color: rgb(18, 74, 91);
+  --vp-tag-bg: rgba(27, 108, 133, 0.14);
+}
+
+[data-theme="dark"] .vp-tag-14ojure {
+  --vp-tag-color: rgb(40, 164, 201);
+  --vp-tag-hover-color: rgb(74, 185, 219);
+  --vp-tag-bg: rgba(40, 164, 201, 0.14);
+}
+.vp-tag-yp9dyq {
+  --vp-tag-color: rgb(153, 81, 25);
+  --vp-tag-hover-color: rgb(110, 58, 18);
+  --vp-tag-bg: rgba(153, 81, 25, 0.14);
+}
+
+[data-theme="dark"] .vp-tag-yp9dyq {
+  --vp-tag-color: rgb(222, 128, 55);
+  --vp-tag-hover-color: rgb(229, 155, 99);
+  --vp-tag-bg: rgba(222, 128, 55, 0.14);
+}
+.vp-tag-1kefqh1 {
+  --vp-tag-color: rgb(41, 115, 25);
+  --vp-tag-hover-color: rgb(26, 73, 16);
+  --vp-tag-bg: rgba(41, 115, 25, 0.14);
+}
+
+[data-theme="dark"] .vp-tag-1kefqh1 {
+  --vp-tag-color: rgb(62, 174, 37);
+  --vp-tag-hover-color: rgb(80, 211, 50);
+  --vp-tag-bg: rgba(62, 174, 37, 0.14);
+}
+.vp-tag-131noro {
+  --vp-tag-color: rgb(187, 37, 67);
+  --vp-tag-hover-color: rgb(144, 29, 52);
+  --vp-tag-bg: rgba(187, 37, 67, 0.14);
+}
+
+[data-theme="dark"] .vp-tag-131noro {
+  --vp-tag-color: rgb(228, 118, 140);
+  --vp-tag-hover-color: rgb(236, 161, 176);
+  --vp-tag-bg: rgba(228, 118, 140, 0.14);
+}
+.vp-tag-3c24m5 {
+  --vp-tag-color: rgb(163, 37, 179);
+  --vp-tag-hover-color: rgb(125, 29, 137);
+  --vp-tag-bg: rgba(163, 37, 179, 0.14);
+}
+
+[data-theme="dark"] .vp-tag-3c24m5 {
+  --vp-tag-color: rgb(212, 113, 225);
+  --vp-tag-hover-color: rgb(225, 155, 234);
+  --vp-tag-bg: rgba(212, 113, 225, 0.14);
 }

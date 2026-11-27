@@ -1,4 +1,4 @@
-export const icons = "{}"
+export const icons = {"co":[],"bg":{},"mask":{}}
 
 if (import.meta.webpackHot) {
   import.meta.webpackHot.accept()

@@ -1,5 +1,5 @@
 import './articleTagColors.css'
-export const articleTagColors = {"工作经验":"53y4","计算机网络":"vmgd","大小端":"vmgd","操作系统":"jmc3","模拟器":"ypzp","bochs":"y9bv","qemu":"ypzp","RTOS":"e9o8"}
+export const articleTagColors = {"工作经验":"z966gw","计算机网络":"euwm0r","大小端":"1cbxx9j","操作系统":"14ojure","模拟器":"yp9dyq","bochs":"1kefqh1","qemu":"131noro","RTOS":"3c24m5"}
 
 if (import.meta.webpackHot) {
   import.meta.webpackHot.accept()

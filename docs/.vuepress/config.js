@@ -79,7 +79,7 @@ var _hmt = _hmt || [];
         lifetime: 'session',       // 'session' | 'always' | 'once'
         border: true,
         id: "新课优惠",
-        title: "新课上线！《从零手写RTOS》",
+        title: "《从0手写嵌入式操作系统》",
         contentType: "markdown",
         contentFile: "docs/notes/rtos_note.md",
       },
@@ -360,6 +360,7 @@ var _hmt = _hmt || [];
         {
           type: "doc",
           dir: '/notes/tech/rtos100/',
+          title: '嵌入式操作系统100问',
           linkPrefix: "/tech/rtos100/",
           sidebar: [
             {

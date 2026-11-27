@@ -13,14 +13,15 @@
     "vp-update": "npx vp-update"
   },
   "devDependencies": {
-    "@vuepress/bundler-vite": "2.0.0-rc.26",
+    "@vuepress/bundler-vite": "2.0.0-rc.32",
     "http-server": "^14.1.1",
     "typescript": "^5.9.3",
-    "vue": "^3.5.22",
-    "vuepress": "2.0.0-rc.26",
-    "vuepress-theme-plume": "1.0.0-rc.174"
+    "vue": "^3.5.46",
+    "vuepress": "2.0.0-rc.32",
+    "vuepress-plugin-md-power": "1.0.0-rc.219",
+    "vuepress-theme-plume": "1.0.0-rc.219"
   },
   "engines": {
-    "node": "^20.6.0 || >=22.0.0"
+    "node": "^20.19.0 || >=22.12.0"
   }
 }

@@ -1,4 +1,4 @@
-export const encrypt = [false,":","",[],{}]
+export const encrypt = ["eJyLjgUAARUAuQ==","eJyrrgUAAXUA+Q==",0,""]
 
 if (import.meta.webpackHot) {
   import.meta.webpackHot.accept()
