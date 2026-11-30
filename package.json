@@ -10,6 +10,7 @@
     "docs:dev": "vuepress dev docs",
     "docs:dev-clean": "vuepress dev docs --clean-cache --clean-temp",
     "docs:preview": "http-server docs/.vuepress/dist",
+    "indexnow": "node scripts/indexnow.mjs",
     "vp-update": "npx vp-update"
   },
   "devDependencies": {

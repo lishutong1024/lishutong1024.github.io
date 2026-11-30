@@ -9,6 +9,7 @@ export default defineUserConfig({
     head: [
       ['meta', { name: 'keywords', content: '嵌入式操作系统, RTOS, 手写操作系统, TCP/IP协议栈, 嵌入式开发, 内核原理, 任务调度, 内存管理' }],
       ['meta', { name: 'baidu-site-verification', content: 'codeva-n3LKQouHGZ' }],
+      ['meta', { name: 'msvalidate.01', content: 'D2C901DF9B165C11B907262F3FBEC9ED' }],
       ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
       ['style', {}, `
 /* 首页顶部轮播：去掉容器留白，大图横向铺满 */
