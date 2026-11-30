@@ -4,8 +4,9 @@ title: 嵌入式操作系统与RTOS教程
 description: 专注于嵌入式操作系统、RTOS、TCP/IP协议栈等底层技术讲解。从0手写操作系统内核，深入浅出理解计算机底层原理，涵盖任务管理、调度、内存管理、中断、IPC等核心机制，助你提升嵌入式开发能力。
 keywords: 嵌入式操作系统, RTOS, 手写操作系统, TCP/IP协议栈, 嵌入式开发, 内核原理, 任务调度, 内存管理
 config:
+  - type: custom
   - type: hero
-    full: true
+    full: false
     effect: tint-plate
     effectConfig:
       light:
@@ -29,7 +30,7 @@ config:
           value: 255
           offset: 40
     hero:
-      name: 李述铜的嵌入式课堂
+      name: 欢迎关注我的课程
       tagline: 深研底层，练就硬核内功
       text: 专注嵌入式操作系统、RTOS、TCP/IP协议栈等底层技术讲解，从0手写内核，助你真正理解计算机工作原理
       actions:
@@ -76,14 +77,25 @@ config:
     circle: true
     description: 如果你希望从不一样的角度，更深入地掌握嵌入式、操作系统、协议栈等技术原理，欢迎加入我的课程！
     avatar: /avatar.png
-  - type: custom
+  - type: image-text
+    title: 有疑问？先聊聊
+    description: 对课程内容、学习路线或环境搭建有疑问，可扫码加我微信直接沟通。
+    image: /wx-ask.png
+    width: 220
+    list:
+      - title: 微信直接答疑
+        description: 加我微信说明具体问题，工作时间内回复
 pageLayout: home
 ---
-::: info
-如果你对我的课程感兴趣，可以选择[开始学习](https://app7ulykyut1996.pc.xiaoe-tech.com)或者[了解课程](../../../notes/courses/core/diylinux.md)!
-
-如果对课程有疑问是，欢迎扫下面的微信与我取得联系。
-
-![李述铜微信客服二维码](/wx-ask.png)
-
-:::
+<Swiper
+  mode="banner"
+  :height="560"
+  :delay="4000"
+  navigation
+  pause-on-mouse-enter
+  :items="[
+    { link: '/image/banner-rtos.jpg', href: '/blog/diyrtos/', alt: '从0手写嵌入式操作系统' },
+    { link: '/image/banner-x86.jpg', href: '/courses/xqolj80m/', alt: '从0手写x86操作系统' },
+    { link: '/image/banner-tcpip.jpg', href: '/course/tcpip/', alt: '从0手写TCP/IP协议栈' }
+  ]"
+/>

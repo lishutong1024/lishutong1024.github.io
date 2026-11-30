@@ -9,8 +9,51 @@ export default defineUserConfig({
     head: [
       ['meta', { name: 'keywords', content: '嵌入式操作系统, RTOS, 手写操作系统, TCP/IP协议栈, 嵌入式开发, 内核原理, 任务调度, 内存管理' }],
       ['meta', { name: 'baidu-site-verification', content: 'codeva-y4YVaKcM8p' }],
-      ['meta', { property: 'og:image', content: '/rtosv2.png' }],
       ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
+      ['style', {}, `
+/* 首页顶部轮播：去掉容器留白，大图横向铺满 */
+.vp-home-custom, .vp-home-custom .container { max-width: none !important; padding: 0 !important; }
+.vp-home-custom .swiper { height: min(calc(100vw / 3), 640px) !important; }
+.vp-home-custom .vp-swiper { margin: 0 !important; }
+
+/* 轮播左右箭头：主题默认取背景色（浅色下就是白色），压在图上几乎看不见 */
+.vp-home-custom .swiper-button-prev,
+.vp-home-custom .swiper-button-next {
+  width: 46px !important;
+  height: 46px !important;
+  margin-top: -23px !important;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.32);
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+  transition: background 0.2s ease;
+}
+.vp-home-custom .swiper-button-prev:hover,
+.vp-home-custom .swiper-button-next:hover { background: rgba(0, 0, 0, 0.55); }
+.vp-home-custom .swiper-button-prev::after,
+.vp-home-custom .swiper-button-next::after {
+  font-size: 18px !important;
+  color: #fff !important;
+}
+
+/* 分页圆点：白色半透明，任何底图上都能看清 */
+.vp-home-custom .swiper-pagination { bottom: 14px; }
+/* 主题开了 dynamicBullets，非当前项会被缩到 3px 几乎看不见，这里统一还原成实心圆点 */
+.vp-home-custom .swiper-pagination-bullet {
+  width: 10px !important;
+  height: 10px !important;
+  background: rgba(255, 255, 255, 0.55) !important;
+  opacity: 1 !important;
+  transform: scale(1) !important;
+  box-shadow: 0 0 3px rgba(0, 0, 0, 0.4);
+  transition: background 0.2s ease;
+}
+.vp-home-custom .swiper-pagination-bullet-active {
+  width: 11px !important;
+  height: 11px !important;
+  background: #fff !important;
+}
+      `],
       ['script', {}, `
 var _hmt = _hmt || [];
 (function() {
@@ -66,11 +109,22 @@ var _hmt = _hmt || [];
       logo: '/logo.png',      // logo
       footer: { copyright: 'Copyright © 2023-present lishutong' },
       hostname: 'https://lishutong1024.cn/',
+
+      // 生成 /llms.txt、/llms-full.txt 及每页 markdown，便于 AI 搜索抓取
+      llmstxt: true,
+
       plugins: {
         // 启用pdf阅读
         markdownPower: {
           pdf: true,
           bilibili: true,
+        },
+        // SEO：可用默认值，也可自定义
+        seo: {
+          canonical: 'https://lishutong1024.cn',   // 每页 rel=canonical，消除多域名重复内容
+          author: '李述铜',                        // 结构化数据 author、og:article:author
+          fallBackImage: 'https://lishutong1024.cn/rtosv2.png',  // 无配图时的兜底分享图
+          isArticle: (page) => !page.frontmatter.home,           // 首页判为 WebPage，其余为 Article
         },
       },
 
