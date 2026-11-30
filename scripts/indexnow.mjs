@@ -72,8 +72,22 @@ async function main() {
   const text = await res.text()
   console.log(`IndexNow 返回 ${res.status}: ${text}`)
 
-  // 200 OK / 202 Accepted 均视为成功；其余为异常
-  if (res.status !== 200 && res.status !== 202) process.exit(1)
+  // 200 OK / 202 Accepted：成功接收
+  if (res.status === 200 || res.status === 202) {
+    console.log('IndexNow 推送成功。')
+    return
+  }
+
+  // 403 站点验证尚未完成、429 限流：属于暂时性状态，不让 CI 标红，
+  // 等搜索引擎侧验证通过后，下次部署会自动重试成功。
+  if (res.status === 403 || res.status === 429) {
+    console.warn(`IndexNow 暂未接收（${res.status}），属暂时性状态，跳过本次，下次部署自动重试。`)
+    process.exit(0)
+  }
+
+  // 400 参数错误 / 422 URL 与站点不符：真实配置错误，需要排查
+  console.error('IndexNow 推送被拒绝，需检查 host / key / URL 配置。')
+  process.exit(1)
 }
 
 main().catch((err) => {
